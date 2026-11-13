@@ -175,10 +175,17 @@ function HomeContent({ posts }: { posts: PostMeta[] }) {
             url: SITE_URL,
             email: "kerja@raisilham.com",
             jobTitle: "Software Engineer",
+            worksFor: {
+              "@type": "Organization",
+              name: "Adibayu Group",
+              url: "https://adibayu.com",
+            },
             alumniOf: ["Universitas Airlangga", "Bangkit Academy"],
             knowsAbout: [
-              "Laravel", "Next.js", "React", "TypeScript", "Python",
-              "TensorFlow", "Machine Learning", "PostgreSQL", "Docker",
+              "PHP", "Laravel", "Inertia.js", "Livewire", "React", "Next.js",
+              "TypeScript", "Kotlin", "Jetpack Compose", "Android Development",
+              "Laravel Reverb", "REST API", "PostgreSQL", "MySQL",
+              "GitHub Actions", "Docker", "Python", "TensorFlow", "Machine Learning",
             ],
             sameAs: [
               "https://github.com/raisilhamn",
@@ -196,7 +203,7 @@ function HomeContent({ posts }: { posts: PostMeta[] }) {
           Software Engineer.<br />
         </h1>
         <p className="text-base leading-relaxed text-[var(--color-muted)] max-w-prose">
-          Software engineer. Built systems used by 500+ institutions. Mentored 25 ML students to graduation at Bangkit Academy.
+          Built systems used by 500+ institutions. Mentored 25 ML students to graduation at Bangkit Academy.
           Cum Laude graduate in Information Systems.
         </p>
         <div className="mt-5 flex gap-2">
