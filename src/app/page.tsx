@@ -137,7 +137,7 @@ const education = [
     degree: "S.Kom., Information Systems",
     school: "Universitas Airlangga",
     period: "2020 \u2013 2024",
-    detail: "GPA 3.74/4.00 \u2014 Cum Laude",
+    detail: "GPA 3.74/4.00, Cum Laude",
   },
   {
     degree: "Machine Learning Path",
@@ -145,6 +145,15 @@ const education = [
     period: "2023",
     detail: "TensorFlow Developer Certificate",
   },
+];
+
+const achievements = [
+  { title: "P2MW Funding, Digital Business Category", detail: "Finalist", period: "aug 2023" },
+  { title: "Speaker, HackFest Workshop on Flutter State Management", detail: "GDSC Unair", period: "mar 2023" },
+  { title: "IDCamp Scholarship, Advanced Android Developer Track", detail: "Scholarship Recipient", period: "feb 2023" },
+  { title: "IDCamp Scholarship, Intermediate Android Developer Track", detail: "Scholarship Recipient", period: "sep 2022" },
+  { title: "Governor of DIY Achievement Award (Anugerah Prestasi)", detail: "Scholarship Recipient", period: "nov 2018", href: "https://bit.ly/penghargaan-rais" },
+  { title: "National Kihajar Mobile Application Competition", detail: "2nd Place Winner", period: "oct 2018", href: "https://bit.ly/LAMK-rais" },
 ];
 
 export default function HomePage() {
@@ -187,7 +196,7 @@ function HomeContent({ posts }: { posts: PostMeta[] }) {
           Software Engineer.<br />
         </h1>
         <p className="text-base leading-relaxed text-[var(--color-muted)] max-w-prose">
-          Software engineer. Built systems used by 500+ institutions. Mentored 25 ML students to graduation.
+          Software engineer. Built systems used by 500+ institutions. Mentored 25 ML students to graduation at Bangkit Academy.
           Cum Laude graduate in Information Systems.
         </p>
         <div className="mt-5 flex gap-2">
@@ -329,6 +338,33 @@ function HomeContent({ posts }: { posts: PostMeta[] }) {
             </div>
             <span className="font-mono text-xs text-[var(--color-muted-2)] shrink-0">2026</span>
           </div>
+        </div>
+      </section>
+
+      {/* Achievements */}
+      <section className="mb-16">
+        <h2 className="font-sans text-sm font-semibold mb-6 flex items-center gap-2">
+          <span className="w-1 h-4 rounded-full bg-[var(--color-fg)] inline-block" />
+          Achievements
+        </h2>
+        <div className="space-y-3">
+          {achievements.map((a) => (
+            <div key={a.title} className="flex items-start justify-between gap-4 border-b border-[var(--color-border)] pb-3">
+              <div>
+                <p className="text-sm font-medium font-sans">
+                  {a.href ? (
+                    <a href={a.href} target="_blank" rel="noopener noreferrer" className="text-[var(--color-fg)] hover:underline">
+                      {a.title}
+                    </a>
+                  ) : (
+                    a.title
+                  )}
+                </p>
+                <p className="text-xs text-[var(--color-muted)]">{a.detail}</p>
+              </div>
+              <span className="font-mono text-xs text-[var(--color-muted-2)] shrink-0">{a.period}</span>
+            </div>
+          ))}
         </div>
       </section>
 

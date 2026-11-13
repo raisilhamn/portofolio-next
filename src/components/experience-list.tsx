@@ -92,9 +92,17 @@ export function ExperienceList({ experiences }: { experiences: Experience[] }) {
                 <span className="font-mono text-xs text-[var(--color-muted-2)]">{exp.period}</span>
                 <span
                   aria-hidden="true"
-                  className={`font-mono text-sm text-[var(--color-muted-2)] transition-transform duration-300 ease-out motion-reduce:transition-none ${pinned ? "rotate-45" : ""}`}
+                  className={`flex h-7 w-7 items-center justify-center rounded-full border transition-[transform,color,border-color,background-color] duration-300 ease-out motion-reduce:transition-none ${
+                    pinned
+                      ? "rotate-45 border-[var(--color-fg)] bg-[var(--color-fg)] text-[var(--color-bg)]"
+                      : expanded
+                        ? "border-[var(--color-fg)] text-[var(--color-fg)]"
+                        : "border-[var(--color-border-hover)] text-[var(--color-muted)]"
+                  }`}
                 >
-                  +
+                  <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round">
+                    <path d="M8 3v10M3 8h10" />
+                  </svg>
                 </span>
               </button>
             </div>
