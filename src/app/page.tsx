@@ -20,6 +20,23 @@ const skills = [
 
 const experiences = [
   {
+    title: "IT Web Developer Specialist",
+    company: "Adibayu Group",
+    companyUrl: "https://adibayu.com",
+    period: "jun 2026 – present",
+    summary: "Leading web and Android products end to end, from pharmacy membership to field sales across 4,900 outlets.",
+    details: [
+      "Led apotek.roconal.com from requirements to production - a pharmacy membership and corporate-wellness platform with 40+ modules (onboarding, corporate benefits, health-check records, loyalty points, QR cards, RBAC, live chat) on Laravel 12, Inertia.js, React 19, and TypeScript",
+      "Standardized the frontend on reusable custom hooks, shadcn/ui, React Hook Form, and Zod for one consistent form and validation pattern across every module",
+      "Extended the platform to mobile with a Sanctum-secured REST API and a native Android app (Kotlin, Jetpack Compose, Hilt, Room, Retrofit) featuring offline-first caching, Google and biometric sign-in, medicine reminders, and Firebase push",
+      "Delivered real-time pharmacist live chat on web and Android via Laravel Reverb (WebSockets) with queue positions, agent availability, and push fallback; moved imports and notifications to queued jobs monitored by Horizon and Pulse",
+      "Established the release safety net: 180+ PHPUnit test classes, GitHub Actions CI on every push, and Deployer zero-downtime releases with one-click rollback, backed by Cloudflare R2 backups, Telegram alerts, and uptime monitoring",
+      "Built and performance-tuned roconal.com e-commerce (cart, checkout, wishlist, reviews), eliminating N+1 and duplicate queries through eager loading, caching, and indexing, verified with load-testing scripts",
+      "Owned sales.adibayu.com and its Android app end to end, digitizing field sales across 4,900 active outlets with planning, role-based outlet assignment, optimized Google Maps routes, and GPS- and shift-aware visit reporting",
+    ],
+    tags: ["Laravel", "React", "TypeScript", "Inertia.js", "Kotlin", "Jetpack Compose"],
+  },
+  {
     title: "Software Engineer",
     company: "SEVIMA",
     companyUrl: "https://sevima.com",
@@ -30,6 +47,7 @@ const experiences = [
       "Developed SIMKERMA, a Laravel collaboration platform with public partner evaluations, bulk Excel import/export with duplicate detection, and automated error reporting",
       "Developed a career services platform within the SIAKAD Cloud ecosystem - job matching, profile management, and career recommendations for students and alumni",
       "Modernized an internal ATS (Laravel, Livewire) handling 10,000+ applicant records with a redesigned UI and streamlined hiring workflows",
+      "Maintained the sevima.com WordPress site - custom theme development, redesigned Contact Us and eBook forms with custom WPForms styling, and a staging environment for safe testing and deployment",
       "Managed training.sevima.com - integrated payment gateways, automated email delivery, and digital certificate distribution",
       "Resolved 700+ tickets in an Agile team, shipping 86 features and 256 bug fixes",
     ],
