@@ -95,6 +95,12 @@ const projects = [
     tags: ["VitePress", "Vue", "PWA", "Markdown"],
   },
   {
+    title: "KetikSKD",
+    description: "Monkeytype-inspired typing test that uses SKD CPNS study material (TWK, TIU, TKP) as practice text - 44 topics, 25 to 200 word rounds, WPM and accuracy charts, missed-word review, saved progress per topic, and multiple themes. Built with Next.js as a static export. Live at skd.raisilham.com.",
+    href: "https://skd.raisilham.com",
+    tags: ["Next.js", "React", "JavaScript", "Markdown"],
+  },
+  {
     title: "Shortlink",
     description: "URL shortener with click analytics - public links expire in 7 days, signed-in users get permanent links with full analytics (clicks by country, referrer, daily chart), admin panel for moderation. Built with Next.js 16, Drizzle ORM, Turso, and NextAuth. Live at s.raisilham.com.",
     href: "https://github.com/raisilhamn/shortlink-next",
